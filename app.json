@@ -1,24 +1,17 @@
 {
   "expo": {
-    "name": "TarjetaContacto",
-    "slug": "TarjetaContacto",
+    "name": "contactos-app",
+    "slug": "contactos-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSContactsUsageDescription": "Necesitamos acceder a tus contactos para mostrarlos en la lista."
       }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      ["expo-contacts", { "contactsPermission": "Necesitamos acceder a tus contactos para mostrarlos en la lista." }]
+    ]
   }
 }
